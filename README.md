@@ -1,3 +1,4 @@
+
 <h1 align="center">Meshack Kiplimo</h1>
 
 <p align="center">
@@ -9,12 +10,12 @@
 </p>
 
 <p align="center">
-  <a href="https://mllabz.com"><img src="https://img.shields.io/badge/MLLabz-111111?style=flat-square&logo=cloudflare&logoColor=white" /></a>
-  <a href="https://www.careernext.co.ke"><img src="https://img.shields.io/badge/CareerNext-111111?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://app.nyumbapms.com"><img src="https://img.shields.io/badge/NyumbaPMS-111111?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/meshacklimok"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:limomeshk@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=meshacklimok&label=Views&color=111111&style=flat-square" />
+  <a href="https://mllabz.com"><img src="https://img.shields.io/badge/MLLabz-111111?style=flat-square&logo=cloudflare&logoColor=white" alt="MLLabz" /></a>
+  <a href="https://www.careernext.co.ke"><img src="https://img.shields.io/badge/CareerNext-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="CareerNext" /></a>
+  <a href="https://app.nyumbapms.com"><img src="https://img.shields.io/badge/NyumbaPMS-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="NyumbaPMS" /></a>
+  <a href="https://www.linkedin.com/in/meshacklimok"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:limomeshk@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=meshacklimok&label=Views&color=111111&style=flat-square" alt="Profile views" />
 </p>
 
 <br />
@@ -43,7 +44,6 @@ I write down what I build and why. Decisions, problem briefs, and experiments ar
 | **[MLLabz](https://mllabz.com)** | Company website with a Lab of data experiments, case studies, and an Insights section, plus an admin dashboard for publishing. Hosted on Cloudflare Workers. | Next.js, React, TypeScript, Tailwind, MDX, Keystatic |
 | **[CareerNext](https://www.careernext.co.ke)** | Live platform where students calculate KCSE cluster points, find courses they qualify for across universities, KMTCs, TVETs and TTCs, and get AI career guidance. Includes mentorship booking and M-Pesa payments. | Django, PostgreSQL, M-Pesa STK Push, OpenAI |
 
-
 <br />
 
 ### From the MLLabz Lab
@@ -65,24 +65,30 @@ Short write-ups with the code and data behind every number.
 | **Data & ML** | NumPy, Pandas, Matplotlib, scikit-learn |
 | **Platform** | Cloudflare Workers, Cloudinary, Git & GitHub |
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,django,postgres,ts,react,nextjs,tailwind,cloudflare,git,github&theme=dark" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,postgres,ts,react,nextjs,tailwind,cloudflare,git,github&theme=dark" alt="Technologies and tools" />
 </p>
 
 <br />
+
 ### Activity & Languages
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=meshacklimok&show_icons=true&hide_border=true&bg_color=00000000&title_color=8B949E&icon_color=8B949E&text_color=8B949E&hide_title=true&include_all_commits=true&hide=issues&rank_icon=github](https://github-readme-stats.vercel.app/api?username=meshacklimok\&show_icons=true\&hide_border=true\&bg_color=00000000\&title_color=8B949E\&icon_color=8B949E\&text_color=8B949E\&hide_title=true\&include_all_commits=true\&hide=issues\&rank_icon=github)" alt="GitHub activity statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=meshacklimok&layout=compact&langs_count=10&hide_border=true&bg_color=00000000&title_color=8B949E&text_color=8B949E&hide=jupyter%20notebook&card_width=400](https://github-readme-stats.vercel.app/api/top-langs/?username=meshacklimok\&layout=compact\&langs_count=10\&hide_border=true\&bg_color=00000000\&title_color=8B949E\&text_color=8B949E\&hide=jupyter%20notebook\&card_width=400)" alt="Most-used programming languages" /> \</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=meshacklimok&show_icons=true&hide_border=true&bg_color=00000000&title_color=8B949E&icon_color=8B949E&text_color=8B949E&hide_title=true&include_all_commits=true&hide=issues&rank_icon=github" alt="GitHub activity statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meshacklimok&layout=compact&langs_count=10&hide_border=true&bg_color=00000000&title_color=8B949E&text_color=8B949E&hide=jupyter%20notebook&card_width=400" alt="Most-used programming languages" />
+</p>
 
-\<p align="center">   \<i>Language distribution reflects the code GitHub detects in your repositories.\</i> \</p>
+<p align="center">
+  <i>Language distribution reflects the code GitHub detects in your repositories.</i>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=meshacklimok&hide_border=true&background=00000000&ring=8B949E&fire=8B949E&currStreakLabel=8B949E](https://github-readme-streak-stats.herokuapp.com/?user=meshacklimok\&hide_border=true\&background=00000000\&ring=8B949E\&fire=8B949E\&currStreakLabel=8B949E)" alt="GitHub contribution streak" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=meshacklimok&hide_border=true&background=00000000&ring=8B949E&fire=8B949E&currStreakLabel=8B949E" alt="GitHub contribution streak" />
+</p>
 
-\<br />
+<br />
 
-\<p align="center">
-&#x20; Open to collaborating on Python, Django, data, AI, and other interesting projects.\<br />
-&#x20; Reach me at \<a href="mailto\:limomeshk\@gmail.com">limomeshk\@gmail.com\</a>.
-\</p>
+<p align="center">
+  Open to collaborating on Python, Django, data, AI, and other interesting projects.<br />
+  Reach me at <a href="mailto:limomeshk@gmail.com">limomeshk@gmail.com</a>.
+</p>
