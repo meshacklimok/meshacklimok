@@ -70,13 +70,16 @@ Short write-ups with the code and data behind every number.
 </p>
 
 <br />
+### Activity & Languages
 
-### Activity
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=meshacklimok&show_icons=true&hide_border=true&bg_color=00000000&title_color=8B949E&icon_color=8B949E&text_color=8B949E&hide_title=true&include_all_commits=true&hide=issues&rank_icon=github](https://github-readme-stats.vercel.app/api?username=meshacklimok\&show_icons=true\&hide_border=true\&bg_color=00000000\&title_color=8B949E\&icon_color=8B949E\&text_color=8B949E\&hide_title=true\&include_all_commits=true\&hide=issues\&rank_icon=github)" alt="GitHub activity statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=meshacklimok&layout=compact&langs_count=10&hide_border=true&bg_color=00000000&title_color=8B949E&text_color=8B949E&hide=jupyter%20notebook&card_width=400](https://github-readme-stats.vercel.app/api/top-langs/?username=meshacklimok\&layout=compact\&langs_count=10\&hide_border=true\&bg_color=00000000\&title_color=8B949E\&text_color=8B949E\&hide=jupyter%20notebook\&card_width=400)" alt="Most-used programming languages" /> \</p>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=meshacklimok&show_icons=true&hide_border=true&bg_color=00000000&title_color=8B949E&icon_color=8B949E&text_color=8B949E&hide_title=true&include_all_commits=true&hide=issues&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meshacklimok&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=8B949E&text_color=8B949E&hide=jupyter%20notebook" />
-</p>
+\<p align="center">   \<i>Language distribution is calculated from the code GitHub can access in your repositories.\</i> \</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=meshacklimok&hide_border=true&background=00000000&ring=8B949E&fire=8B949E&currStreakLabel=8B949E](https://github-readme-streak-stats.herokuapp.com/?user=meshacklimok\&hide_border=true\&background=00000000\&ring=8B949E\&fire=8B949E\&currStreakLabel=8B949E)" alt="GitHub contribution streak" />
+\</p>
+
 
 <br />
 
