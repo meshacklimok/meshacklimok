@@ -71,11 +71,12 @@ Short write-ups with the code and data behind every number.
 
 <br />
 
+
 ### Activity & Languages
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=meshacklimok&show_icons=true&hide_border=true&bg_color=00000000&title_color=8B949E&icon_color=8B949E&text_color=8B949E&hide_title=true&include_all_commits=true&hide=issues&rank_icon=github" alt="GitHub activity statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meshacklimok&layout=compact&langs_count=10&hide_border=true&bg_color=00000000&title_color=8B949E&text_color=8B949E&hide=jupyter%20notebook&card_width=400" alt="Most-used programming languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=meshacklimok&show_icons=true&hide_border=true&bg_color=00000000&title_color=8B949E&icon_color=8B949E&text_color=8B949E&hide_title=true&include_all_commits=true&hide=issues&rank_icon=github" height="165" alt="GitHub activity statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=meshacklimok&layout=compact&langs_count=10&hide_border=true&bg_color=00000000&title_color=8B949E&text_color=8B949E&hide=jupyter%20notebook&card_width=400" height="165" alt="Most-used programming languages" />
 </p>
 
 <p align="center">
