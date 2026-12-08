@@ -75,21 +75,14 @@ Short write-ups with the code and data behind every number.
 ### Activity & Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=meshacklimok&show_icons=true&hide_border=true&bg_color=00000000&title_color=8B949E&icon_color=8B949E&text_color=8B949E&hide_title=true&include_all_commits=true&hide=issues&rank_icon=github" height="165" alt="GitHub activity statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=meshacklimok&layout=compact&langs_count=10&hide_border=true&bg_color=00000000&title_color=8B949E&text_color=8B949E&hide=jupyter%20notebook&card_width=400" height="165" alt="Most-used programming languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=meshacklimok&show_icons=true&hide_border=true" alt="GitHub activity statistics" />
 </p>
 
 <p align="center">
-  <i>Language distribution reflects the code GitHub detects in your repositories.</i>
+  <img src="https://skillicons.dev/icons?i=python,django,postgres,ts,react,nextjs,tailwind,cloudflare,git,github&theme=dark" alt="Technologies and tools" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=meshacklimok&hide_border=true&background=00000000&ring=8B949E&fire=8B949E&currStreakLabel=8B949E" alt="GitHub contribution streak" />
-</p>
-
-<br />
-
-<p align="center">
-  Open to collaborating on Python, Django, data, AI, and other interesting projects.<br />
+  Open to collaborating on Python, Django, data, AI, and interesting projects.<br />
   Reach me at <a href="mailto:limomeshk@gmail.com">limomeshk@gmail.com</a>.
 </p>
