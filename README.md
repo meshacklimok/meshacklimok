@@ -75,11 +75,14 @@ Short write-ups with the code and data behind every number.
 ### Activity & Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=meshacklimok&show_icons=true&hide_border=true" alt="GitHub activity statistics" />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=meshacklimok&layout=compact&langs_count=10&hide_border=true"
+    alt="Most-used programming languages"
+  />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,postgres,ts,react,nextjs,tailwind,cloudflare,git,github&theme=dark" alt="Technologies and tools" />
+  <i>Languages detected from the code in my GitHub repositories.</i>
 </p>
 
 <p align="center">
